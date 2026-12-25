@@ -32,3 +32,9 @@ Tap an arrow and it slides away in the direction it points — if its path is cl
 ---
 
 Created by **Chinmoy Deka**
+
+## Latest Update — v5.0
+
+- New harder tiers: Grandmaster and Legend, with bigger and denser boards
+- Smoother scrolling and bug fixes
+- In-game update check: when a newer version is out, the game tells you on open and Update now downloads the latest APK
