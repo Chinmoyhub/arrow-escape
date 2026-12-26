@@ -20,21 +20,22 @@ Arrow Escape is a clean and clever tap puzzle. Study the board, choose your orde
 
 - **Shaped boards** — puzzles built around distinctive board shapes
 - **Daily challenge** — a fresh challenge to come back to every day
-- **Leaderboard** — see how you stack up against other players
+- **Leaderboard** — guests and Google players rank together on one leaderboard
 - **Player reviews** — read what other players think
 - **Progress saving** — sign in with Google to save your progress
 - **Free to play** — jump in and start solving
 
 ## How to Play
 
-Tap an arrow and it slides away in the direction it points — if its path is clear. If another arrow blocks the way, it stays put. Work out the right order, free the blocked arrows, and clear the whole board to win.
+Tap an arrow and it slides away in the direction it points — if its path is clear. If another arrow blocks it, it stays put and you lose a heart. Clear every arrow to win the level.
 
 ---
 
 Created by **Chinmoy Deka**
 
-## Latest Update — v5.0
+## Latest Update — v5.1
 
-- New harder tiers: Grandmaster and Legend, with bigger and denser boards
-- Smoother scrolling and bug fixes
-- In-game update check: when a newer version is out, the game tells you on open and Update now downloads the latest APK
+- Guests and Google players now rank together on one leaderboard
+- Guest players get their own leaderboard name, and can change it on the Me page
+- Simpler, cleaner home screen
+- Small fixes and polish
